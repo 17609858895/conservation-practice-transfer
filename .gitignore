@@ -1,0 +1,7 @@
+data/
+figures/
+tables/
+results/*.csv.gz
+results/log_*
+__pycache__/
+catboost_info/

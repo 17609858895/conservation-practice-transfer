@@ -1,0 +1,17 @@
+a,b,n_groups,n_study
+Grass,Legume,495,50
+Brassica,Legume,150,21
+Legume,Mix_LegumeGrass,142,15
+Brassica,Grass,81,14
+Grass,Mix_LegumeGrass,134,14
+Grass,Mix_Other,93,12
+Legume,Mix_Other,88,11
+Brassica,Mix_Other,33,6
+Broadleaf,Legume,23,6
+Mix_LegumeGrass,Mix_Other,27,6
+Brassica,Mix_LegumeGrass,23,4
+Brassica,Broadleaf,13,3
+Broadleaf,Grass,40,3
+Broadleaf,Mix_Other,10,2
+Broadleaf,Mix_LegumeGrass,7,1
+Legume,LegumeTree,99,1

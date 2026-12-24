@@ -1,0 +1,13 @@
+numpy==1.26.4
+pandas==2.2.2
+scipy==1.13.1
+scikit-learn==1.5.1
+lightgbm==4.6.0
+xgboost==3.2.0
+catboost==1.2.10
+matplotlib==3.9.2
+openpyxl==3.1.5
+requests==2.32.3
+pyproj==3.8.0
+shapely==2.2.0
+geopandas==1.2.0

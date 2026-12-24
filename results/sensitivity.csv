@@ -1,0 +1,763 @@
+data,indicator,prior,panel,tier,n,R2
+all,Yield,mean,every,prior,2240,-0.013543176939646129
+all,Yield,mean,years,prior,1998,-0.013249276857438819
+all,Yield,mean,years,years,1998,0.3592737482403041
+all,Yield,mean,pair,prior,993,-0.026432100785454438
+all,Yield,mean,pair,blocks,993,0.28767297048335405
+all,Yield,mean,pair,arms,993,0.5261315011062302
+all,Yield,forest,every,prior,2240,-0.007996226802461814
+all,Yield,forest,years,prior,1998,-0.03187205866191545
+all,Yield,forest,years,years,1998,0.3526082661158447
+all,Yield,forest,pair,prior,993,-0.16817020440320873
+all,Yield,forest,pair,blocks,993,0.28570714000521324
+all,Yield,forest,pair,arms,993,0.4705367260522868
+all,Yield,forest alone,holdout,record,2240,0.5997555763508227
+all,Yield,forest alone,holdout,study,2240,0.022792464577525817
+all,Biomass,mean,every,prior,370,-0.05930380693598347
+all,Biomass,mean,years,prior,301,-0.039862515691144296
+all,Biomass,mean,years,years,301,0.05374050277689024
+all,Biomass,mean,pair,prior,170,-0.0849523300398396
+all,Biomass,mean,pair,blocks,170,0.2863826596836738
+all,Biomass,mean,pair,arms,170,0.30525795632566566
+all,Biomass,forest,every,prior,370,-0.2784604306825402
+all,Biomass,forest,years,prior,301,-0.2854947880359533
+all,Biomass,forest,years,years,301,-0.2584469951987627
+all,Biomass,forest,pair,prior,170,-0.600026763724038
+all,Biomass,forest,pair,blocks,170,0.27987291505195333
+all,Biomass,forest,pair,arms,170,0.18205469574945465
+all,Biomass,forest alone,holdout,record,370,0.36510065680591686
+all,Biomass,forest alone,holdout,study,370,-0.25695823161016973
+all,SOC,mean,every,prior,1373,-0.03421148594859158
+all,SOC,mean,years,prior,795,-0.04461862959574647
+all,SOC,mean,years,years,795,0.12226285618254906
+all,SOC,mean,pair,prior,741,-0.06779243690909609
+all,SOC,mean,pair,blocks,741,0.21278570386152684
+all,SOC,mean,pair,arms,741,0.6093463140889621
+all,SOC,forest,every,prior,1373,-0.02043525261421597
+all,SOC,forest,years,prior,795,-0.040304831890815906
+all,SOC,forest,years,years,795,0.09273482219777518
+all,SOC,forest,pair,prior,741,-0.043442371505355126
+all,SOC,forest,pair,blocks,741,0.1483215705658173
+all,SOC,forest,pair,arms,741,0.6096783474819756
+all,SOC,forest alone,holdout,record,1373,0.47071346497786637
+all,SOC,forest alone,holdout,study,1373,-0.0328499552144339
+all,TN,mean,every,prior,624,-0.011157385134616504
+all,TN,mean,years,prior,399,-0.012513917546915554
+all,TN,mean,years,years,399,0.09261071868922133
+all,TN,mean,pair,prior,290,-0.019161343002931153
+all,TN,mean,pair,blocks,290,0.45728860880199185
+all,TN,mean,pair,arms,290,0.5395280714389453
+all,TN,forest,every,prior,624,-0.008086290992887157
+all,TN,forest,years,prior,399,0.0012829737400027463
+all,TN,forest,years,years,399,0.12702499773663656
+all,TN,forest,pair,prior,290,0.004551483010966417
+all,TN,forest,pair,blocks,290,0.45662197323089415
+all,TN,forest,pair,arms,290,0.5405064468526612
+all,TN,forest alone,holdout,record,624,0.5206467672265593
+all,TN,forest alone,holdout,study,624,0.029973419799780743
+all,MinN,mean,every,prior,767,-0.056730684646561835
+all,MinN,mean,years,prior,558,-0.1003926448328083
+all,MinN,mean,years,years,558,0.29680819679321246
+all,MinN,mean,pair,prior,433,-0.0848227535963173
+all,MinN,mean,pair,blocks,433,0.3516031495421357
+all,MinN,mean,pair,arms,433,0.6492208783360298
+all,MinN,forest,every,prior,767,-0.0338071917589029
+all,MinN,forest,years,prior,558,-0.10094841086895379
+all,MinN,forest,years,years,558,0.298272825979774
+all,MinN,forest,pair,prior,433,0.011691089489178741
+all,MinN,forest,pair,blocks,433,0.3793257784742833
+all,MinN,forest,pair,arms,433,0.6491014256976182
+all,MinN,forest alone,holdout,record,767,0.5340804221095767
+all,MinN,forest alone,holdout,study,767,-0.14161601075005303
+all,P,mean,every,prior,525,-0.01571785092358957
+all,P,mean,years,prior,328,-0.030943103228854518
+all,P,mean,years,years,328,0.054456760221948675
+all,P,mean,pair,prior,336,-0.020575840663985323
+all,P,mean,pair,blocks,336,0.19358030145592875
+all,P,mean,pair,arms,336,0.5788710001801668
+all,P,forest,every,prior,525,-0.028683676628378674
+all,P,forest,years,prior,328,-0.0313387762490831
+all,P,forest,years,years,328,0.053310565158601664
+all,P,forest,pair,prior,336,-0.022740186501732484
+all,P,forest,pair,blocks,336,0.19423576487899863
+all,P,forest,pair,arms,336,0.5795249126589884
+all,P,forest alone,holdout,record,525,0.3863807994720111
+all,P,forest alone,holdout,study,525,-0.0710891539581402
+all,K,mean,every,prior,373,-0.0429361213644166
+all,K,mean,years,prior,218,-0.048945350340560356
+all,K,mean,years,years,218,0.1173135083024327
+all,K,mean,pair,prior,231,-0.09253757574329713
+all,K,mean,pair,blocks,231,0.2625849306897531
+all,K,mean,pair,arms,231,0.488056306767631
+all,K,forest,every,prior,373,-0.04653384803303329
+all,K,forest,years,prior,218,-0.10780497005574508
+all,K,forest,years,years,218,0.12497453527411762
+all,K,forest,pair,prior,231,-0.054154294238945244
+all,K,forest,pair,blocks,231,0.24981978123627602
+all,K,forest,pair,arms,231,0.4869955495020507
+all,K,forest alone,holdout,record,373,0.3483256290772845
+all,K,forest alone,holdout,study,373,-0.0028652247492222394
+all,pH,mean,every,prior,320,-0.01699279407826948
+all,pH,mean,years,prior,132,-0.02165892148391202
+all,pH,mean,years,years,132,0.06409100628564934
+all,pH,mean,pair,prior,121,-0.04992010445383288
+all,pH,mean,pair,blocks,121,0.027697319503654505
+all,pH,mean,pair,arms,121,0.32916378789115486
+all,pH,forest,every,prior,320,-0.06267676228240249
+all,pH,forest,years,prior,132,-0.10648028751168148
+all,pH,forest,years,years,132,0.045755158310733735
+all,pH,forest,pair,prior,121,-0.10921265975556826
+all,pH,forest,pair,blocks,121,0.019000696500772074
+all,pH,forest,pair,arms,121,0.32299012905055013
+all,pH,forest alone,holdout,record,320,0.26242322053025535
+all,pH,forest alone,holdout,study,320,-0.17449800549807049
+all,BD,mean,every,prior,569,-0.015552249210901259
+all,BD,mean,years,prior,236,-0.01222854099003956
+all,BD,mean,years,years,236,0.02771966543190285
+all,BD,mean,pair,prior,281,-0.061109179030183425
+all,BD,mean,pair,blocks,281,0.1516126351442184
+all,BD,mean,pair,arms,281,0.5197892980774255
+all,BD,forest,every,prior,569,0.08380939577258018
+all,BD,forest,years,prior,236,-0.027000747556695792
+all,BD,forest,years,years,236,0.04733332378819699
+all,BD,forest,pair,prior,281,0.06097693458360898
+all,BD,forest,pair,blocks,281,0.16939004912446376
+all,BD,forest,pair,arms,281,0.5269379036431734
+all,BD,forest alone,holdout,record,569,0.21303540192185977
+all,BD,forest alone,holdout,study,569,0.12974154008331995
+all,Aggregation,mean,every,prior,294,-0.09035377989125681
+all,Aggregation,mean,years,prior,112,-0.022786911332842497
+all,Aggregation,mean,years,years,112,-0.12339141843017298
+all,Aggregation,mean,pair,prior,154,-0.41853246682799705
+all,Aggregation,mean,pair,blocks,154,0.21337978212122677
+all,Aggregation,mean,pair,arms,154,0.5889015375883162
+all,Aggregation,forest,every,prior,294,-0.099828058784736
+all,Aggregation,forest,years,prior,112,-0.04081487677242146
+all,Aggregation,forest,years,years,112,-0.1563938599721777
+all,Aggregation,forest,pair,prior,154,-0.3951964750395258
+all,Aggregation,forest,pair,blocks,154,0.20901333053138316
+all,Aggregation,forest,pair,arms,154,0.5891756670975512
+all,Aggregation,forest alone,holdout,record,294,0.3437286993075168
+all,Aggregation,forest alone,holdout,study,294,-0.1558729834968544
+all,SWC,mean,every,prior,752,-0.07136323392713173
+all,SWC,mean,years,prior,341,-0.028607719613376492
+all,SWC,mean,years,years,341,0.2046802736141876
+all,SWC,mean,pair,prior,424,-0.10292811709363514
+all,SWC,mean,pair,blocks,424,0.14164004181586554
+all,SWC,mean,pair,arms,424,0.6072498436596856
+all,SWC,forest,every,prior,752,-0.11199800067590893
+all,SWC,forest,years,prior,341,-0.4606912047283549
+all,SWC,forest,years,years,341,0.18160046158787735
+all,SWC,forest,pair,prior,424,-0.24732051825154366
+all,SWC,forest,pair,blocks,424,0.1797430128015015
+all,SWC,forest,pair,arms,424,0.5992250971644533
+all,SWC,forest alone,holdout,record,752,0.5619257200240118
+all,SWC,forest alone,holdout,study,752,-0.21758499529806308
+all,MBC,mean,every,prior,297,-0.0044086693247058495
+all,MBC,mean,years,prior,153,-0.10649214649570271
+all,MBC,mean,years,years,153,0.23329399343488655
+all,MBC,mean,pair,prior,104,-0.11066148788570862
+all,MBC,mean,pair,blocks,104,0.2158584338454146
+all,MBC,mean,pair,arms,104,0.4680198505440373
+all,MBC,forest,every,prior,297,0.02125596143300168
+all,MBC,forest,years,prior,153,-0.06639218151913506
+all,MBC,forest,years,years,153,0.23125577906727712
+all,MBC,forest,pair,prior,104,-0.05606404963249689
+all,MBC,forest,pair,blocks,104,0.21516341465883182
+all,MBC,forest,pair,arms,104,0.47793646189193006
+all,MBC,forest alone,holdout,record,297,0.4038446968567939
+all,MBC,forest alone,holdout,study,297,0.1250673612621085
+all,Erosion,mean,every,prior,363,-0.051271352872662934
+all,Erosion,mean,years,prior,147,-0.1492065299331573
+all,Erosion,mean,years,years,147,0.15410687695023217
+all,Erosion,mean,pair,prior,158,-0.06099705471975514
+all,Erosion,mean,pair,blocks,158,0.12712997487892186
+all,Erosion,mean,pair,arms,158,0.5553087831730779
+all,Erosion,forest,every,prior,363,0.04437043909018423
+all,Erosion,forest,years,prior,147,-0.12532997501093313
+all,Erosion,forest,years,years,147,0.1681776881024486
+all,Erosion,forest,pair,prior,158,0.0232027702166282
+all,Erosion,forest,pair,blocks,158,0.17508303164148842
+all,Erosion,forest,pair,arms,158,0.5671832258202834
+all,Erosion,forest alone,holdout,record,363,0.541434626107629
+all,Erosion,forest alone,holdout,study,363,0.14183814591950372
+all,Runoff,mean,every,prior,383,-0.06340623285678726
+all,Runoff,mean,years,prior,201,-0.2347079328867936
+all,Runoff,mean,years,years,201,-0.06665305334460037
+all,Runoff,mean,pair,prior,199,-0.1640544845734655
+all,Runoff,mean,pair,blocks,199,0.2844827989190978
+all,Runoff,mean,pair,arms,199,0.43021782746455584
+all,Runoff,forest,every,prior,383,0.016219915179468747
+all,Runoff,forest,years,prior,201,-0.1327690047453478
+all,Runoff,forest,years,years,201,-0.0531770394864195
+all,Runoff,forest,pair,prior,199,-0.05482806611203461
+all,Runoff,forest,pair,blocks,199,0.28613562766499656
+all,Runoff,forest,pair,arms,199,0.4439661975159924
+all,Runoff,forest alone,holdout,record,383,0.4662302163977725
+all,Runoff,forest alone,holdout,study,383,0.07588917067723955
+all,Nleaching,mean,every,prior,221,-0.19195767631932936
+all,Nleaching,mean,years,prior,192,-0.27084578538503146
+all,Nleaching,mean,years,years,192,-0.17017623445441843
+all,Nleaching,forest,every,prior,221,-0.21716361065313605
+all,Nleaching,forest,years,prior,192,-0.3051009703241905
+all,Nleaching,forest,years,years,192,-0.18313760905900622
+all,Nleaching,forest alone,holdout,record,221,0.538621003371393
+all,Nleaching,forest alone,holdout,study,221,-0.10486107907369147
+no agroforestry,Yield,mean,every,prior,1556,-0.008150382391522104
+no agroforestry,Yield,mean,years,prior,1365,-0.00917337901331261
+no agroforestry,Yield,mean,years,years,1365,0.1742768818407463
+no agroforestry,Yield,mean,pair,prior,611,-0.08254453370510606
+no agroforestry,Yield,mean,pair,blocks,611,0.06561616462105946
+no agroforestry,Yield,mean,pair,arms,611,0.29063670205563086
+no agroforestry,Yield,forest,every,prior,1556,-0.00531836201102176
+no agroforestry,Yield,forest,years,prior,1365,0.0031647806835048975
+no agroforestry,Yield,forest,years,years,1365,0.185530936392015
+no agroforestry,Yield,forest,pair,prior,611,-0.07498755521483202
+no agroforestry,Yield,forest,pair,blocks,611,0.09890215176379269
+no agroforestry,Yield,forest,pair,arms,611,0.30246553978585666
+no agroforestry,Yield,forest alone,holdout,record,1556,0.3838230164319699
+no agroforestry,Yield,forest alone,holdout,study,1556,0.006579118030183961
+no agroforestry,Biomass,mean,every,prior,210,-0.04193364631636598
+no agroforestry,Biomass,mean,years,prior,185,-0.04493856179662892
+no agroforestry,Biomass,mean,years,years,185,-0.046297130982871915
+no agroforestry,Biomass,forest,every,prior,210,0.12359100181603255
+no agroforestry,Biomass,forest,years,prior,185,0.17670038457834547
+no agroforestry,Biomass,forest,years,years,185,0.16227373226052744
+no agroforestry,Biomass,forest alone,holdout,record,210,0.2450607283331978
+no agroforestry,Biomass,forest alone,holdout,study,210,0.12586342971025388
+no agroforestry,SOC,mean,every,prior,1288,-0.05490985827309647
+no agroforestry,SOC,mean,years,prior,747,-0.06432441602635453
+no agroforestry,SOC,mean,years,years,747,0.13787572940666715
+no agroforestry,SOC,mean,pair,prior,685,-0.11596332664498088
+no agroforestry,SOC,mean,pair,blocks,685,0.235661855583024
+no agroforestry,SOC,mean,pair,arms,685,0.6176110844580807
+no agroforestry,SOC,forest,every,prior,1288,-0.009282879554573853
+no agroforestry,SOC,forest,years,prior,747,-0.027502002641119683
+no agroforestry,SOC,forest,years,years,747,0.1482897874774064
+no agroforestry,SOC,forest,pair,prior,685,-0.03522147451828328
+no agroforestry,SOC,forest,pair,blocks,685,0.19005700404608894
+no agroforestry,SOC,forest,pair,arms,685,0.6203602813388078
+no agroforestry,SOC,forest alone,holdout,record,1288,0.4545542761394926
+no agroforestry,SOC,forest alone,holdout,study,1288,-0.04572350373678513
+no agroforestry,TN,mean,every,prior,595,-0.021731307129204458
+no agroforestry,TN,mean,years,prior,382,-0.015465347811357555
+no agroforestry,TN,mean,years,years,382,0.016158958741963048
+no agroforestry,TN,mean,pair,prior,271,-0.022827694910863894
+no agroforestry,TN,mean,pair,blocks,271,0.46433205039482994
+no agroforestry,TN,mean,pair,arms,271,0.5224937115292656
+no agroforestry,TN,forest,every,prior,595,0.009703983704476116
+no agroforestry,TN,forest,years,prior,382,0.008104291056428403
+no agroforestry,TN,forest,years,years,382,0.03748737717244044
+no agroforestry,TN,forest,pair,prior,271,-0.0032361328122869626
+no agroforestry,TN,forest,pair,blocks,271,0.46394853294915905
+no agroforestry,TN,forest,pair,arms,271,0.5239629979656547
+no agroforestry,TN,forest alone,holdout,record,595,0.5263122530465848
+no agroforestry,TN,forest alone,holdout,study,595,0.05593043199938008
+no agroforestry,MinN,mean,every,prior,632,-0.021978492314385756
+no agroforestry,MinN,mean,years,prior,505,-0.034085358101390684
+no agroforestry,MinN,mean,years,years,505,0.2580086067445072
+no agroforestry,MinN,mean,pair,prior,345,-0.039860238422015026
+no agroforestry,MinN,mean,pair,blocks,345,0.3621294545482332
+no agroforestry,MinN,mean,pair,arms,345,0.6134546123963549
+no agroforestry,MinN,forest,every,prior,632,-0.01834712896511892
+no agroforestry,MinN,forest,years,prior,505,-0.029405473450276443
+no agroforestry,MinN,forest,years,years,505,0.26956431279666293
+no agroforestry,MinN,forest,pair,prior,345,-0.032104281877286756
+no agroforestry,MinN,forest,pair,blocks,345,0.36442100420998036
+no agroforestry,MinN,forest,pair,arms,345,0.6117512923076305
+no agroforestry,MinN,forest alone,holdout,record,632,0.4638764898365201
+no agroforestry,MinN,forest alone,holdout,study,632,-0.1699277159373338
+no agroforestry,P,mean,every,prior,455,-0.02991448946988462
+no agroforestry,P,mean,years,prior,287,-0.028697050581975247
+no agroforestry,P,mean,years,years,287,0.037528263989445754
+no agroforestry,P,mean,pair,prior,287,-0.05216320559736731
+no agroforestry,P,mean,pair,blocks,287,0.17715633373837825
+no agroforestry,P,mean,pair,arms,287,0.5551048285690616
+no agroforestry,P,forest,every,prior,455,-0.03648934618314348
+no agroforestry,P,forest,years,prior,287,-0.028927493565438667
+no agroforestry,P,forest,years,years,287,0.04942847699039021
+no agroforestry,P,forest,pair,prior,287,-0.03474180120036019
+no agroforestry,P,forest,pair,blocks,287,0.18074986067612897
+no agroforestry,P,forest,pair,arms,287,0.5556648051832344
+no agroforestry,P,forest alone,holdout,record,455,0.3811096524638615
+no agroforestry,P,forest alone,holdout,study,455,-0.07474690551183572
+no agroforestry,K,mean,every,prior,302,-0.04977614056066337
+no agroforestry,K,mean,years,prior,179,-0.036547803017120684
+no agroforestry,K,mean,years,years,179,-0.023949911207796548
+no agroforestry,K,mean,pair,prior,177,-0.09687620663268381
+no agroforestry,K,mean,pair,blocks,177,0.056482618333596024
+no agroforestry,K,mean,pair,arms,177,0.3594435955522347
+no agroforestry,K,forest,every,prior,302,-0.04349801692430777
+no agroforestry,K,forest,years,prior,179,-0.03811900380610056
+no agroforestry,K,forest,years,years,179,-0.026536170029849204
+no agroforestry,K,forest,pair,prior,177,-0.08035321449890542
+no agroforestry,K,forest,pair,blocks,177,0.059573297429901806
+no agroforestry,K,forest,pair,arms,177,0.3593621266655017
+no agroforestry,K,forest alone,holdout,record,302,0.21179050898378338
+no agroforestry,K,forest alone,holdout,study,302,-0.040769434399632765
+no agroforestry,pH,mean,every,prior,267,-0.027827249128961062
+no agroforestry,pH,mean,years,prior,104,-0.045980321923412726
+no agroforestry,pH,mean,years,years,104,0.06701281453439456
+no agroforestry,pH,mean,pair,prior,93,-0.036927181001745746
+no agroforestry,pH,mean,pair,blocks,93,-0.048123792338550464
+no agroforestry,pH,mean,pair,arms,93,0.4181864066948624
+no agroforestry,pH,forest,every,prior,267,-0.027762438632993103
+no agroforestry,pH,forest,years,prior,104,-0.0655778826864919
+no agroforestry,pH,forest,years,years,104,0.053094264656651236
+no agroforestry,pH,forest,pair,prior,93,0.013132498329625375
+no agroforestry,pH,forest,pair,blocks,93,-0.04420986950782679
+no agroforestry,pH,forest,pair,arms,93,0.42277328820553095
+no agroforestry,pH,forest alone,holdout,record,267,0.31301885028890397
+no agroforestry,pH,forest alone,holdout,study,267,-0.13040104757324866
+no agroforestry,BD,mean,every,prior,546,-0.030280902232696416
+no agroforestry,BD,mean,years,prior,219,-0.05852060115296398
+no agroforestry,BD,mean,years,years,219,0.1543782823153138
+no agroforestry,BD,mean,pair,prior,271,-0.07835102388505111
+no agroforestry,BD,mean,pair,blocks,271,0.1787379943916756
+no agroforestry,BD,mean,pair,arms,271,0.44487429013369684
+no agroforestry,BD,forest,every,prior,546,-0.04860254357199678
+no agroforestry,BD,forest,years,prior,219,-0.34889461366163665
+no agroforestry,BD,forest,years,years,219,0.06168234765074887
+no agroforestry,BD,forest,pair,prior,271,-0.0147523251435846
+no agroforestry,BD,forest,pair,blocks,271,0.15116296250085703
+no agroforestry,BD,forest,pair,arms,271,0.4588586926063668
+no agroforestry,BD,forest alone,holdout,record,546,0.2161021683795895
+no agroforestry,BD,forest alone,holdout,study,546,-0.004414221349484215
+no agroforestry,Aggregation,mean,every,prior,290,-0.1236151862514614
+no agroforestry,Aggregation,mean,years,prior,112,-0.11128481096147369
+no agroforestry,Aggregation,mean,years,years,112,-0.12385261305825157
+no agroforestry,Aggregation,mean,pair,prior,154,-0.37147569747507614
+no agroforestry,Aggregation,mean,pair,blocks,154,0.214350343652143
+no agroforestry,Aggregation,mean,pair,arms,154,0.5898123253089622
+no agroforestry,Aggregation,forest,every,prior,290,-0.12381457661985795
+no agroforestry,Aggregation,forest,years,prior,112,-0.11138573751915914
+no agroforestry,Aggregation,forest,years,years,112,-0.12606535740179048
+no agroforestry,Aggregation,forest,pair,prior,154,-0.37147569747507614
+no agroforestry,Aggregation,forest,pair,blocks,154,0.214350343652143
+no agroforestry,Aggregation,forest,pair,arms,154,0.5898123253089622
+no agroforestry,Aggregation,forest alone,holdout,record,290,0.3665678592496697
+no agroforestry,Aggregation,forest alone,holdout,study,290,-0.05583842231938796
+no agroforestry,SWC,mean,every,prior,660,-0.10603158841477489
+no agroforestry,SWC,mean,years,prior,300,0.052700569413219656
+no agroforestry,SWC,mean,years,years,300,0.21977338264831303
+no agroforestry,SWC,mean,pair,prior,373,-0.2714468581791063
+no agroforestry,SWC,mean,pair,blocks,373,0.30577127828425876
+no agroforestry,SWC,mean,pair,arms,373,0.5844271663280388
+no agroforestry,SWC,forest,every,prior,660,-0.4179841666773543
+no agroforestry,SWC,forest,years,prior,300,-0.2617607003184892
+no agroforestry,SWC,forest,years,years,300,0.14265835534516869
+no agroforestry,SWC,forest,pair,prior,373,-0.3448667987648679
+no agroforestry,SWC,forest,pair,blocks,373,0.32120188508147074
+no agroforestry,SWC,forest,pair,arms,373,0.5686991504997307
+no agroforestry,SWC,forest alone,holdout,record,660,0.4658730668554121
+no agroforestry,SWC,forest alone,holdout,study,660,-0.3070994814642922
+no agroforestry,MBC,mean,every,prior,297,-0.0044086693247058495
+no agroforestry,MBC,mean,years,prior,153,-0.10649214649570271
+no agroforestry,MBC,mean,years,years,153,0.23329399343488655
+no agroforestry,MBC,mean,pair,prior,104,-0.11066148788570862
+no agroforestry,MBC,mean,pair,blocks,104,0.2158584338454146
+no agroforestry,MBC,mean,pair,arms,104,0.4680198505440373
+no agroforestry,MBC,forest,every,prior,297,0.021255885644971384
+no agroforestry,MBC,forest,years,prior,153,-0.0663922884407464
+no agroforestry,MBC,forest,years,years,153,0.23125636737107425
+no agroforestry,MBC,forest,pair,prior,104,-0.05606427560936189
+no agroforestry,MBC,forest,pair,blocks,104,0.21516345283040306
+no agroforestry,MBC,forest,pair,arms,104,0.4779365833639455
+no agroforestry,MBC,forest alone,holdout,record,297,0.4038446968567939
+no agroforestry,MBC,forest alone,holdout,study,297,0.1250673612621085
+no agroforestry,Erosion,mean,every,prior,290,-0.0426136855541821
+no agroforestry,Erosion,mean,pair,prior,119,-0.07523745265973725
+no agroforestry,Erosion,mean,pair,blocks,119,0.5133205634020955
+no agroforestry,Erosion,mean,pair,arms,119,0.5404235638223178
+no agroforestry,Erosion,forest,every,prior,290,0.04545686380483138
+no agroforestry,Erosion,forest,pair,prior,119,-0.007360872452677469
+no agroforestry,Erosion,forest,pair,blocks,119,0.5113979288067293
+no agroforestry,Erosion,forest,pair,arms,119,0.4631873598500641
+no agroforestry,Erosion,forest alone,holdout,record,290,0.3827821955559455
+no agroforestry,Erosion,forest alone,holdout,study,290,0.04800373527990309
+no agroforestry,Runoff,mean,every,prior,325,-0.05687674164108847
+no agroforestry,Runoff,mean,years,prior,146,-0.33351696624900806
+no agroforestry,Runoff,mean,years,years,146,0.05240709978584557
+no agroforestry,Runoff,mean,pair,prior,153,-0.21849101094926016
+no agroforestry,Runoff,mean,pair,blocks,153,0.38170531116102546
+no agroforestry,Runoff,mean,pair,arms,153,0.40355324438948803
+no agroforestry,Runoff,forest,every,prior,325,-0.0409814450655559
+no agroforestry,Runoff,forest,years,prior,146,-0.30292087601516404
+no agroforestry,Runoff,forest,years,years,146,0.03625751480275463
+no agroforestry,Runoff,forest,pair,prior,153,-0.20007290130101185
+no agroforestry,Runoff,forest,pair,blocks,153,0.378393747444975
+no agroforestry,Runoff,forest,pair,arms,153,0.4208057048215298
+no agroforestry,Runoff,forest alone,holdout,record,325,0.44839015472032684
+no agroforestry,Runoff,forest alone,holdout,study,325,-0.03306210917277319
+no agroforestry,Nleaching,mean,every,prior,184,-0.2586322744544387
+no agroforestry,Nleaching,mean,years,prior,156,-0.3980588890624599
+no agroforestry,Nleaching,mean,years,years,156,0.5017075612504772
+no agroforestry,Nleaching,forest,every,prior,184,-0.19874390652950336
+no agroforestry,Nleaching,forest,years,prior,156,-0.32992043408036964
+no agroforestry,Nleaching,forest,years,years,156,0.5016724763562722
+no agroforestry,Nleaching,forest alone,holdout,record,184,0.6791295325413969
+no agroforestry,Nleaching,forest alone,holdout,study,184,-0.026705973594894683
+cover crops only,Yield,mean,every,prior,1313,-0.013429247117145326
+cover crops only,Yield,mean,years,prior,1198,-0.011870698800741541
+cover crops only,Yield,mean,years,years,1198,0.16019827368811512
+cover crops only,Yield,mean,pair,prior,548,-0.06075111661492394
+cover crops only,Yield,mean,pair,blocks,548,0.07585183880028235
+cover crops only,Yield,mean,pair,arms,548,0.2980981049191427
+cover crops only,Yield,forest,every,prior,1313,0.033064138978755264
+cover crops only,Yield,forest,years,prior,1198,0.03878107700571365
+cover crops only,Yield,forest,years,years,1198,0.1678344669466213
+cover crops only,Yield,forest,pair,prior,548,0.016045193399233493
+cover crops only,Yield,forest,pair,blocks,548,0.10260669724999716
+cover crops only,Yield,forest,pair,arms,548,0.31536329319472844
+cover crops only,Yield,forest alone,holdout,record,1313,0.4090231531309475
+cover crops only,Yield,forest alone,holdout,study,1313,0.006165756359173824
+cover crops only,Biomass,mean,every,prior,199,-0.022360637273794337
+cover crops only,Biomass,mean,years,prior,174,-0.018365551142055514
+cover crops only,Biomass,mean,years,years,174,-0.036715795247495686
+cover crops only,Biomass,forest,every,prior,199,0.06928577264141966
+cover crops only,Biomass,forest,years,prior,174,0.10269114013352909
+cover crops only,Biomass,forest,years,years,174,0.07028004042030145
+cover crops only,Biomass,forest alone,holdout,record,199,0.08018004379802912
+cover crops only,Biomass,forest alone,holdout,study,199,0.08337238721478157
+cover crops only,SOC,mean,every,prior,834,-0.19662981338962537
+cover crops only,SOC,mean,years,prior,478,-0.31813450682477407
+cover crops only,SOC,mean,years,years,478,0.04538566390971943
+cover crops only,SOC,mean,pair,prior,508,-0.39311879085494206
+cover crops only,SOC,mean,pair,blocks,508,0.07302657798289236
+cover crops only,SOC,mean,pair,arms,508,0.33173358603647884
+cover crops only,SOC,forest,every,prior,834,-0.23819939939451018
+cover crops only,SOC,forest,years,prior,478,-0.3502152701826595
+cover crops only,SOC,forest,years,years,478,0.04336008342253428
+cover crops only,SOC,forest,pair,prior,508,-0.4108647654192432
+cover crops only,SOC,forest,pair,blocks,508,0.08101712951448514
+cover crops only,SOC,forest,pair,arms,508,0.33347958065573113
+cover crops only,SOC,forest alone,holdout,record,834,0.3530157819836509
+cover crops only,SOC,forest alone,holdout,study,834,-0.3877808792544921
+cover crops only,TN,mean,every,prior,319,-0.11720165369625657
+cover crops only,TN,mean,years,prior,209,-0.5714686470457468
+cover crops only,TN,mean,years,years,209,0.014656424455464112
+cover crops only,TN,mean,pair,prior,140,-0.1360990987974422
+cover crops only,TN,mean,pair,blocks,140,0.3316354887245968
+cover crops only,TN,mean,pair,arms,140,0.15928652887036787
+cover crops only,TN,forest,every,prior,319,-0.12485043852561861
+cover crops only,TN,forest,years,prior,209,-0.5566906302318044
+cover crops only,TN,forest,years,years,209,0.004800189305121938
+cover crops only,TN,forest,pair,prior,140,-0.15177905989909335
+cover crops only,TN,forest,pair,blocks,140,0.3288890056887517
+cover crops only,TN,forest,pair,arms,140,0.16291930573887026
+cover crops only,TN,forest alone,holdout,record,319,0.30562870489707106
+cover crops only,TN,forest alone,holdout,study,319,-0.21967515429612594
+cover crops only,MinN,mean,every,prior,594,-0.15776872904977557
+cover crops only,MinN,mean,years,prior,505,-0.15506432712111407
+cover crops only,MinN,mean,years,years,505,0.24695216941340514
+cover crops only,MinN,mean,pair,prior,341,-0.2365547924874285
+cover crops only,MinN,mean,pair,blocks,341,0.3665816475723046
+cover crops only,MinN,mean,pair,arms,341,0.6036041729626533
+cover crops only,MinN,forest,every,prior,594,-0.204647116028841
+cover crops only,MinN,forest,years,prior,505,-0.20579381300110566
+cover crops only,MinN,forest,years,years,505,0.24210273492058365
+cover crops only,MinN,forest,pair,prior,341,-0.24615588779227915
+cover crops only,MinN,forest,pair,blocks,341,0.35368065555530925
+cover crops only,MinN,forest,pair,arms,341,0.5787302388922895
+cover crops only,MinN,forest alone,holdout,record,594,0.48483007318099414
+cover crops only,MinN,forest alone,holdout,study,594,-0.5973860172547878
+cover crops only,P,mean,every,prior,241,-0.05811148111940456
+cover crops only,P,mean,years,prior,123,-0.03943425807132295
+cover crops only,P,mean,years,years,123,-0.40673036674142615
+cover crops only,P,mean,pair,prior,169,-0.04717065574290058
+cover crops only,P,mean,pair,blocks,169,0.014315421608632972
+cover crops only,P,mean,pair,arms,169,0.5892982621446972
+cover crops only,P,forest,every,prior,241,-0.04186498541666017
+cover crops only,P,forest,years,prior,123,-0.02858783126002451
+cover crops only,P,forest,years,years,123,-0.39996734941334533
+cover crops only,P,forest,pair,prior,169,-0.03275789136764273
+cover crops only,P,forest,pair,blocks,169,0.022813226598623282
+cover crops only,P,forest,pair,arms,169,0.5888182320429135
+cover crops only,P,forest alone,holdout,record,241,0.2671276018247566
+cover crops only,P,forest alone,holdout,study,241,0.02400806917996745
+cover crops only,K,mean,every,prior,116,-0.11534687278873501
+cover crops only,K,forest,every,prior,116,-0.10377428449177994
+cover crops only,K,forest alone,holdout,record,116,0.42945348098405844
+cover crops only,K,forest alone,holdout,study,116,0.03507216861339657
+cover crops only,pH,mean,every,prior,109,-0.008129445063101537
+cover crops only,pH,forest,every,prior,109,-0.004985811747604263
+cover crops only,pH,forest alone,holdout,record,109,0.3345007467073293
+cover crops only,pH,forest alone,holdout,study,109,-0.0029978011024986984
+cover crops only,BD,mean,every,prior,312,-0.019534971200209084
+cover crops only,BD,mean,years,prior,127,-0.0481731088896582
+cover crops only,BD,mean,years,years,127,0.08533888001424983
+cover crops only,BD,mean,pair,prior,180,-0.011085734443897044
+cover crops only,BD,mean,pair,blocks,180,0.04088091677659966
+cover crops only,BD,mean,pair,arms,180,0.4986091720932345
+cover crops only,BD,forest,every,prior,312,-0.03222181041098593
+cover crops only,BD,forest,years,prior,127,-0.01092987410939883
+cover crops only,BD,forest,years,years,127,0.1343922954890454
+cover crops only,BD,forest,pair,prior,180,-0.029415980843806144
+cover crops only,BD,forest,pair,blocks,180,0.06878332245590613
+cover crops only,BD,forest,pair,arms,180,0.5165821354538382
+cover crops only,BD,forest alone,holdout,record,312,0.30710000883472033
+cover crops only,BD,forest alone,holdout,study,312,-0.12624225347598905
+cover crops only,Aggregation,mean,every,prior,188,-0.07424877885515424
+cover crops only,Aggregation,mean,pair,prior,110,-0.09460268136849015
+cover crops only,Aggregation,mean,pair,blocks,110,0.05566929531086451
+cover crops only,Aggregation,mean,pair,arms,110,0.5770186217184812
+cover crops only,Aggregation,forest,every,prior,188,-0.07787001496399326
+cover crops only,Aggregation,forest,pair,prior,110,-0.10066085181055806
+cover crops only,Aggregation,forest,pair,blocks,110,0.05290832744750906
+cover crops only,Aggregation,forest,pair,arms,110,0.5773420927460142
+cover crops only,Aggregation,forest alone,holdout,record,188,0.3097747732067735
+cover crops only,Aggregation,forest alone,holdout,study,188,-0.061230064895953173
+cover crops only,SWC,mean,every,prior,424,-0.10266146064322235
+cover crops only,SWC,mean,years,prior,276,-0.12865458608279234
+cover crops only,SWC,mean,years,years,276,0.1436303629084814
+cover crops only,SWC,mean,pair,prior,241,-0.14575424585752939
+cover crops only,SWC,mean,pair,blocks,241,0.2642642028767409
+cover crops only,SWC,mean,pair,arms,241,0.633182031677584
+cover crops only,SWC,forest,every,prior,424,-0.10169832881980656
+cover crops only,SWC,forest,years,prior,276,-0.11592105589781454
+cover crops only,SWC,forest,years,years,276,0.14322568284873827
+cover crops only,SWC,forest,pair,prior,241,-0.15647041258057248
+cover crops only,SWC,forest,pair,blocks,241,0.26240879983776155
+cover crops only,SWC,forest,pair,arms,241,0.6319515409935159
+cover crops only,SWC,forest alone,holdout,record,424,0.4699806141861057
+cover crops only,SWC,forest alone,holdout,study,424,-0.273519075685261
+cover crops only,MBC,mean,every,prior,160,-0.07750037332818716
+cover crops only,MBC,mean,years,prior,109,-0.17229838424237975
+cover crops only,MBC,mean,years,years,109,-0.08142390878891015
+cover crops only,MBC,mean,pair,prior,94,-0.16432430234207396
+cover crops only,MBC,mean,pair,blocks,94,-0.1577814895123273
+cover crops only,MBC,mean,pair,arms,94,0.4037821668085255
+cover crops only,MBC,forest,every,prior,160,-0.08665572814857492
+cover crops only,MBC,forest,years,prior,109,-0.1239649030171408
+cover crops only,MBC,forest,years,years,109,-0.07664310723283219
+cover crops only,MBC,forest,pair,prior,94,-0.13502662962271583
+cover crops only,MBC,forest,pair,blocks,94,-0.166188010725824
+cover crops only,MBC,forest,pair,arms,94,0.41775542999615156
+cover crops only,MBC,forest alone,holdout,record,160,0.3247206635752765
+cover crops only,MBC,forest alone,holdout,study,160,-0.12679678336817868
+cover crops only,Runoff,mean,every,prior,152,-0.3767444169308303
+cover crops only,Runoff,mean,years,prior,108,-0.670536724203872
+cover crops only,Runoff,mean,years,years,108,-0.0745407315104536
+cover crops only,Runoff,mean,pair,prior,96,-0.7196968974182869
+cover crops only,Runoff,mean,pair,blocks,96,0.2613669138430377
+cover crops only,Runoff,mean,pair,arms,96,0.48732264335587305
+cover crops only,Runoff,forest,every,prior,152,-0.38879353593078525
+cover crops only,Runoff,forest,years,prior,108,-0.6703971549451155
+cover crops only,Runoff,forest,years,years,108,-0.0738197914891805
+cover crops only,Runoff,forest,pair,prior,96,-0.7346460578234257
+cover crops only,Runoff,forest,pair,blocks,96,0.26065277688953137
+cover crops only,Runoff,forest,pair,arms,96,0.4863682554795937
+cover crops only,Runoff,forest alone,holdout,record,152,0.48588314340353855
+cover crops only,Runoff,forest alone,holdout,study,152,-0.3389837965191149
+cover crops only,Nleaching,mean,every,prior,166,-0.3453171825174912
+cover crops only,Nleaching,mean,years,prior,156,-0.4127823222341642
+cover crops only,Nleaching,mean,years,years,156,0.49849860907104315
+cover crops only,Nleaching,forest,every,prior,166,-0.2888986419889108
+cover crops only,Nleaching,forest,years,prior,156,-0.35209840188725683
+cover crops only,Nleaching,forest,years,years,156,0.5012763945484673
+cover crops only,Nleaching,forest alone,holdout,record,166,0.6653235071289938
+cover crops only,Nleaching,forest alone,holdout,study,166,-0.3829958128868858
+repeats kept,Yield,mean,every,prior,2379,-0.02157489645787458
+repeats kept,Yield,mean,years,prior,2133,-0.021119348642870683
+repeats kept,Yield,mean,years,years,2133,0.3727344165422226
+repeats kept,Yield,mean,pair,prior,1072,-0.0404869785375197
+repeats kept,Yield,mean,pair,blocks,1072,0.26929168507257695
+repeats kept,Yield,mean,pair,arms,1072,0.5514105947713843
+repeats kept,Yield,forest,every,prior,2379,0.08316922159236406
+repeats kept,Yield,forest,years,prior,2133,0.07596050440857793
+repeats kept,Yield,forest,years,years,2133,0.38456648201059407
+repeats kept,Yield,forest,pair,prior,1072,-0.046192942092686984
+repeats kept,Yield,forest,pair,blocks,1072,0.27530336478901185
+repeats kept,Yield,forest,pair,arms,1072,0.5413837178952444
+repeats kept,Yield,forest alone,holdout,record,2379,0.6083368950342576
+repeats kept,Yield,forest alone,holdout,study,2379,0.07268757319266195
+repeats kept,Biomass,mean,every,prior,375,-0.06493318745319798
+repeats kept,Biomass,mean,years,prior,302,-0.03910884336091924
+repeats kept,Biomass,mean,years,years,302,0.05648490327271016
+repeats kept,Biomass,mean,pair,prior,175,-0.1034387054803878
+repeats kept,Biomass,mean,pair,blocks,175,0.2957534050089601
+repeats kept,Biomass,mean,pair,arms,175,0.33324230309710146
+repeats kept,Biomass,forest,every,prior,375,-0.2719711316425184
+repeats kept,Biomass,forest,years,prior,302,-0.2819377396890077
+repeats kept,Biomass,forest,years,years,302,-0.23745539014540462
+repeats kept,Biomass,forest,pair,prior,175,-0.5793508543840635
+repeats kept,Biomass,forest,pair,blocks,175,0.2933420317302208
+repeats kept,Biomass,forest,pair,arms,175,0.22674794992933545
+repeats kept,Biomass,forest alone,holdout,record,375,0.3434475767252716
+repeats kept,Biomass,forest alone,holdout,study,375,-0.26036552890775977
+repeats kept,SOC,mean,every,prior,1516,-0.04704732073275264
+repeats kept,SOC,mean,years,prior,888,-0.05257130347382688
+repeats kept,SOC,mean,years,years,888,0.22017496544255155
+repeats kept,SOC,mean,pair,prior,861,-0.0963927972744465
+repeats kept,SOC,mean,pair,blocks,861,0.2217174801034364
+repeats kept,SOC,mean,pair,arms,861,0.6512812237920718
+repeats kept,SOC,forest,every,prior,1516,-0.0239412573202491
+repeats kept,SOC,forest,years,prior,888,-0.035277726877214866
+repeats kept,SOC,forest,years,years,888,0.19776424849825813
+repeats kept,SOC,forest,pair,prior,861,-0.03685048051683082
+repeats kept,SOC,forest,pair,blocks,861,0.11728309573237772
+repeats kept,SOC,forest,pair,arms,861,0.6525464335146436
+repeats kept,SOC,forest alone,holdout,record,1516,0.4997114124953149
+repeats kept,SOC,forest alone,holdout,study,1516,-0.03399236345846246
+repeats kept,TN,mean,every,prior,716,-0.023542679031628655
+repeats kept,TN,mean,years,prior,465,-0.027571867149761564
+repeats kept,TN,mean,years,years,465,0.21760656516928711
+repeats kept,TN,mean,pair,prior,357,-0.03069635290352357
+repeats kept,TN,mean,pair,blocks,357,0.4673671900229781
+repeats kept,TN,mean,pair,arms,357,0.5971008517460279
+repeats kept,TN,forest,every,prior,716,-0.00573304036597122
+repeats kept,TN,forest,years,prior,465,-0.010808534003867054
+repeats kept,TN,forest,years,years,465,0.22423077901640243
+repeats kept,TN,forest,pair,prior,357,-0.025702364830582303
+repeats kept,TN,forest,pair,blocks,357,0.4672834193986656
+repeats kept,TN,forest,pair,arms,357,0.5974322947371724
+repeats kept,TN,forest alone,holdout,record,716,0.555709799036813
+repeats kept,TN,forest alone,holdout,study,716,-0.058891445990086444
+repeats kept,MinN,mean,every,prior,831,-0.06830883217570038
+repeats kept,MinN,mean,years,prior,593,-0.11370351633996023
+repeats kept,MinN,mean,years,years,593,0.37220190553822297
+repeats kept,MinN,mean,pair,prior,509,-0.04720265446463201
+repeats kept,MinN,mean,pair,blocks,509,0.3915007097024835
+repeats kept,MinN,mean,pair,arms,509,0.6855849682620934
+repeats kept,MinN,forest,every,prior,831,-0.10178501088012282
+repeats kept,MinN,forest,years,prior,593,-0.17318082996814477
+repeats kept,MinN,forest,years,years,593,0.3765080847504222
+repeats kept,MinN,forest,pair,prior,509,-0.05281235425869979
+repeats kept,MinN,forest,pair,blocks,509,0.4127228690070893
+repeats kept,MinN,forest,pair,arms,509,0.6847381813735545
+repeats kept,MinN,forest alone,holdout,record,831,0.5394860770542148
+repeats kept,MinN,forest alone,holdout,study,831,-0.16222059328121174
+repeats kept,P,mean,every,prior,552,-0.02327431424785531
+repeats kept,P,mean,years,prior,327,-0.0259288659879664
+repeats kept,P,mean,years,years,327,0.1433751629032053
+repeats kept,P,mean,pair,prior,365,-0.029439800570452812
+repeats kept,P,mean,pair,blocks,365,0.22346730094494394
+repeats kept,P,mean,pair,arms,365,0.6867203377597204
+repeats kept,P,forest,every,prior,552,-0.02360949454005623
+repeats kept,P,forest,years,prior,327,-0.020708488649384238
+repeats kept,P,forest,years,years,327,0.14469282423603314
+repeats kept,P,forest,pair,prior,365,-0.018897866720650303
+repeats kept,P,forest,pair,blocks,365,0.2220301988607204
+repeats kept,P,forest,pair,arms,365,0.6860886042721239
+repeats kept,P,forest alone,holdout,record,552,0.3879841368819932
+repeats kept,P,forest alone,holdout,study,552,-0.06988586017374088
+repeats kept,K,mean,every,prior,398,-0.054582159959406296
+repeats kept,K,mean,years,prior,223,-0.050026795027469095
+repeats kept,K,mean,years,years,223,0.12175263708587658
+repeats kept,K,mean,pair,prior,250,-0.12542686156165295
+repeats kept,K,mean,pair,blocks,250,0.25173106542800094
+repeats kept,K,mean,pair,arms,250,0.5155978638500274
+repeats kept,K,forest,every,prior,398,-0.046233072946221476
+repeats kept,K,forest,years,prior,223,-0.0878091959588505
+repeats kept,K,forest,years,years,223,0.1254819559376672
+repeats kept,K,forest,pair,prior,250,-0.07638464911507326
+repeats kept,K,forest,pair,blocks,250,0.24840442507642646
+repeats kept,K,forest,pair,arms,250,0.5175626649205933
+repeats kept,K,forest alone,holdout,record,398,0.3853966661394639
+repeats kept,K,forest alone,holdout,study,398,-0.009172291355578288
+repeats kept,pH,mean,every,prior,392,-0.01674423298086425
+repeats kept,pH,mean,years,prior,156,-0.027274117457650293
+repeats kept,pH,mean,years,years,156,0.10212735827450992
+repeats kept,pH,mean,pair,prior,188,-0.057776692560316256
+repeats kept,pH,mean,pair,blocks,188,-0.04829899531552573
+repeats kept,pH,mean,pair,arms,188,0.36429995842463514
+repeats kept,pH,forest,every,prior,392,-0.053739645368218625
+repeats kept,pH,forest,years,prior,156,-0.10662068435988714
+repeats kept,pH,forest,years,years,156,0.08649158651568423
+repeats kept,pH,forest,pair,prior,188,-0.12784199205412317
+repeats kept,pH,forest,pair,blocks,188,-0.06590937522573115
+repeats kept,pH,forest,pair,arms,188,0.3584611251575035
+repeats kept,pH,forest alone,holdout,record,392,0.28963429871518165
+repeats kept,pH,forest alone,holdout,study,392,-0.16331244859127292
+repeats kept,BD,mean,every,prior,897,-0.04438996286124164
+repeats kept,BD,mean,years,prior,389,-0.0036962474278825486
+repeats kept,BD,mean,years,years,389,0.08291550904135048
+repeats kept,BD,mean,pair,prior,535,-0.10663266973470797
+repeats kept,BD,mean,pair,blocks,535,0.10741809012836534
+repeats kept,BD,mean,pair,arms,535,0.6071137651588611
+repeats kept,BD,forest,every,prior,897,-0.02136860494146897
+repeats kept,BD,forest,years,prior,389,-0.07256689651199344
+repeats kept,BD,forest,years,years,389,0.07480818706803083
+repeats kept,BD,forest,pair,prior,535,-0.08062134975700608
+repeats kept,BD,forest,pair,blocks,535,0.1034165103116731
+repeats kept,BD,forest,pair,arms,535,0.6105049568551449
+repeats kept,BD,forest alone,holdout,record,897,0.29995167143952484
+repeats kept,BD,forest alone,holdout,study,897,-0.0032486439387637844
+repeats kept,Aggregation,mean,every,prior,303,-0.0518855040807884
+repeats kept,Aggregation,mean,years,prior,113,-0.005026071207474558
+repeats kept,Aggregation,mean,years,years,113,-0.03443507126609724
+repeats kept,Aggregation,mean,pair,prior,164,-0.20965113377535727
+repeats kept,Aggregation,mean,pair,blocks,164,0.22853382407315348
+repeats kept,Aggregation,mean,pair,arms,164,0.6411438935807758
+repeats kept,Aggregation,forest,every,prior,303,-0.027458450297731307
+repeats kept,Aggregation,forest,years,prior,113,-0.009332763813597378
+repeats kept,Aggregation,forest,years,years,113,-0.03797448435073436
+repeats kept,Aggregation,forest,pair,prior,164,-0.15107998975642412
+repeats kept,Aggregation,forest,pair,blocks,164,0.22509694294184468
+repeats kept,Aggregation,forest,pair,arms,164,0.6396921440778194
+repeats kept,Aggregation,forest alone,holdout,record,303,0.3377997353524683
+repeats kept,Aggregation,forest alone,holdout,study,303,-0.030736085633850996
+repeats kept,SWC,mean,every,prior,820,-0.04404843228037225
+repeats kept,SWC,mean,years,prior,368,-0.01644509253141102
+repeats kept,SWC,mean,years,years,368,0.19422931102576801
+repeats kept,SWC,mean,pair,prior,510,-0.06318341418201379
+repeats kept,SWC,mean,pair,blocks,510,0.1410896278775513
+repeats kept,SWC,mean,pair,arms,510,0.6392434542451448
+repeats kept,SWC,forest,every,prior,820,-0.05183034357290994
+repeats kept,SWC,forest,years,prior,368,-0.35657991898585784
+repeats kept,SWC,forest,years,years,368,0.17853608635514184
+repeats kept,SWC,forest,pair,prior,510,-0.1848740061652958
+repeats kept,SWC,forest,pair,blocks,510,0.17388347205127597
+repeats kept,SWC,forest,pair,arms,510,0.6352662570248795
+repeats kept,SWC,forest alone,holdout,record,820,0.5460142324290176
+repeats kept,SWC,forest alone,holdout,study,820,-0.15977694455109415
+repeats kept,MBC,mean,every,prior,304,-0.004065056623328234
+repeats kept,MBC,mean,years,prior,159,-0.0948299619715991
+repeats kept,MBC,mean,years,years,159,0.23471920704183613
+repeats kept,MBC,mean,pair,prior,108,-0.0992631113580873
+repeats kept,MBC,mean,pair,blocks,108,0.22260044515533195
+repeats kept,MBC,mean,pair,arms,108,0.47691851252348305
+repeats kept,MBC,forest,every,prior,304,0.023260844231930755
+repeats kept,MBC,forest,years,prior,159,-0.056310488697741024
+repeats kept,MBC,forest,years,years,159,0.23067191376464946
+repeats kept,MBC,forest,pair,prior,108,-0.050988304708308174
+repeats kept,MBC,forest,pair,blocks,108,0.22092789588023065
+repeats kept,MBC,forest,pair,arms,108,0.48320918680211
+repeats kept,MBC,forest alone,holdout,record,304,0.4326366671775683
+repeats kept,MBC,forest alone,holdout,study,304,0.12055037420704628
+repeats kept,Erosion,mean,every,prior,398,-0.006875340713362599
+repeats kept,Erosion,mean,years,prior,166,-0.16870912879425104
+repeats kept,Erosion,mean,years,years,166,0.22400731018765996
+repeats kept,Erosion,mean,pair,prior,175,-0.016647801973662668
+repeats kept,Erosion,mean,pair,blocks,175,0.18892737851231012
+repeats kept,Erosion,mean,pair,arms,175,0.5946691027735951
+repeats kept,Erosion,forest,every,prior,398,0.07662260603582938
+repeats kept,Erosion,forest,years,prior,166,-0.14374952670428187
+repeats kept,Erosion,forest,years,years,166,0.2498155456195611
+repeats kept,Erosion,forest,pair,prior,175,0.019201760257687828
+repeats kept,Erosion,forest,pair,blocks,175,0.23340024533426162
+repeats kept,Erosion,forest,pair,arms,175,0.5925110929488051
+repeats kept,Erosion,forest alone,holdout,record,398,0.5523995718943673
+repeats kept,Erosion,forest alone,holdout,study,398,0.1423153611512885
+repeats kept,Runoff,mean,every,prior,402,-0.07361992463251643
+repeats kept,Runoff,mean,years,prior,209,-0.23764944561730683
+repeats kept,Runoff,mean,years,years,209,-0.006974730584209832
+repeats kept,Runoff,mean,pair,prior,214,-0.17769004829928958
+repeats kept,Runoff,mean,pair,blocks,214,0.2936752416099301
+repeats kept,Runoff,mean,pair,arms,214,0.466804508686116
+repeats kept,Runoff,forest,every,prior,402,-0.08702947705482922
+repeats kept,Runoff,forest,years,prior,209,-0.29791001335754475
+repeats kept,Runoff,forest,years,years,209,-0.04931437072247635
+repeats kept,Runoff,forest,pair,prior,214,-0.23999476006170717
+repeats kept,Runoff,forest,pair,blocks,214,0.2846426764307729
+repeats kept,Runoff,forest,pair,arms,214,0.45831324715354915
+repeats kept,Runoff,forest alone,holdout,record,402,0.39308715391450477
+repeats kept,Runoff,forest alone,holdout,study,402,-0.120077910175584
+repeats kept,Nleaching,mean,every,prior,234,-0.17401309523876618
+repeats kept,Nleaching,mean,years,prior,205,-0.23791176861125263
+repeats kept,Nleaching,mean,years,years,205,-0.15619278746308796
+repeats kept,Nleaching,forest,every,prior,234,-0.19643988772985788
+repeats kept,Nleaching,forest,years,prior,205,-0.2670005600135694
+repeats kept,Nleaching,forest,years,years,205,-0.16848318133833406
+repeats kept,Nleaching,forest alone,holdout,record,234,0.5899261068385653
+repeats kept,Nleaching,forest alone,holdout,study,234,-0.09994388025067891
