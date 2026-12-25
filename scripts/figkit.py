@@ -6,10 +6,8 @@ Composition method:
     legends, colour bars included) into its grid cell, so rows and columns align by what
     the reader sees, not by the plot rectangles;
   * panel letters sit in the outer left gutter, regular weight;
-  * standalone() renders each panel again on its own canvas with the same draw function
-    (subfigures are not cropped from the combined figure);
-  * main figures are drawn at their printed width of 146 mm with regular-weight Arial text of 8 pt
-    (print_setup, print_figure); supplementary figures use a larger canvas with 13 pt text (setup);
+  * all figures are drawn at their printed width of 146 mm with regular-weight Arial text of 8 pt
+    (print_setup, print_figure);
   * one palette (nature_new), coast-only Robinson world maps on Natural Earth 1:50m land;
   * save() reports every point, line or bar that lies outside the limits of its axes.
 """
@@ -58,14 +56,13 @@ SEQ_ROSE = LinearSegmentedColormap.from_list("pal_rose", ["#FFFFFF", ROSE])
 SEQ_TEAL = LinearSegmentedColormap.from_list("pal_teal", ["#FFFFFF", TEAL])
 DIV_CMAP = LinearSegmentedColormap.from_list("pal_div", [BLUE, "#FFFFFF", ROSE])
 LAND_FACE, LAND_EDGE = "#EEF0F2", "#B7B7B7"
-# text size, widths and distances in points: supplementary canvas, and main figures at printed size
-STYLE = dict(fs=13.0, axis=1.3, tick=1.2, ticklen=6, tickpad=5, labelpad=7, thin=1.0, letter=17, gap=5, point=52, edge=0.6, bar=2.2)
-PRINT = dict(fs=8.0, axis=0.7, tick=0.7, ticklen=3, tickpad=2, labelpad=2.5, thin=0.6, letter=10, gap=3, point=19, edge=0.4, bar=1.3)
+# text size, line widths, distances (pt) and marker areas (pt2) at printed size
+STYLE = dict(fs=8.0, axis=0.7, tick=0.7, ticklen=3, tickpad=2, labelpad=2.5, thin=0.6, letter=10, gap=3, point=19, edge=0.4, bar=1.3)
 PRINT_WIDTH_MM = 146.0
 BASEMAP = FIG / "basemap" / "ne_50m_land.geojson"
 
 
-def setup() -> None:
+def print_setup() -> None:
     configure_publication_style()
     k = STYLE
     plt.rcParams["font.family"] = "sans-serif"
@@ -76,33 +73,22 @@ def setup() -> None:
                          "axes.titlesize": k["fs"], "axes.titleweight": "normal",
                          "axes.labelweight": "normal", "mathtext.default": "regular",
                          "axes.linewidth": k["axis"], "xtick.major.width": k["tick"], "ytick.major.width": k["tick"],
-                         "xtick.major.size": k["ticklen"], "ytick.major.size": k["ticklen"]})
-
-
-def print_setup() -> None:
-    """Settings of the main figures: drawn at printed size, 8 pt text."""
-    STYLE.update(PRINT)
-    setup()
-    plt.rcParams.update({"mathtext.fontset": "custom", "mathtext.rm": "Arial", "mathtext.it": "Arial:italic"})
+                         "xtick.major.size": k["ticklen"], "ytick.major.size": k["ticklen"],
+                         "mathtext.fontset": "custom", "mathtext.rm": "Arial", "mathtext.it": "Arial:italic"})
 
 
 def print_figure(height_mm):
-    """Canvas of a main figure: 146 mm wide, the width of the figure in the manuscript."""
+    """Canvas of a figure: 146 mm wide, its width in the manuscript."""
     return plt.figure(figsize=(PRINT_WIDTH_MM / 25.4, height_mm / 25.4))
 
 
 def print_grid(fig, heights, hspace_pt=10):
-    """Rows of a main figure (relative heights) with a gutter for the panel letters on the left."""
+    """Rows of a figure (relative heights) with a gutter for the panel letters on the left."""
     w, h = fig.get_size_inches() * 72
     rows = len(heights)
     mean = (h - 4 - hspace_pt * (rows - 1)) / rows
     return fig.add_gridspec(rows, 1, height_ratios=heights, left=11 / w, right=1 - 2 / w, top=1 - 2 / h, bottom=2 / h,
                             hspace=hspace_pt / mean)
-
-
-def publication_figure(figsize):
-    """Compact the canvas before drawing; type sizes stay in points."""
-    return plt.figure(figsize=np.asarray(figsize) * 0.78)
 
 
 def clean_axis(ax, xlabel=None, ylabel=None, n=5, x=True, y=True):
@@ -286,36 +272,14 @@ def save(fig, folder, stem, letters=True, dpi=600):
         add_panel_letters(fig, report)
     qa = FIG / "_qa"
     qa.mkdir(exist_ok=True)
-    printed = abs(fig.get_size_inches()[0] * 25.4 - PRINT_WIDTH_MM) < 0.01       # main figures keep their exact width
-    box_ = {} if printed else dict(bbox_inches="tight", pad_inches=0.06)
     audit = dict(alignment=report, outside_limits=outside_limits(fig), unexpected_colours=[list(c) for c in palette_report(fig)],
                  min_font_pt=min([t.get_fontsize() for t in fig.findobj(Text) if t.get_visible() and t.get_text()] or [0]))
     (qa / f"{stem}.json").write_text(json.dumps(audit, indent=1), encoding="utf-8")
     meta_png, meta_pdf = {"Software": None}, {"Creator": None, "Producer": None}
-    fig.savefig(folder / f"{stem}.png", dpi=dpi, facecolor="white", metadata=meta_png, **box_)
-    fig.savefig(folder / f"{stem}.pdf", facecolor="white", metadata=meta_pdf, **box_)
+    fig.savefig(folder / f"{stem}.png", dpi=dpi, facecolor="white", metadata=meta_png)
+    fig.savefig(folder / f"{stem}.pdf", facecolor="white", metadata=meta_pdf)
     plt.close(fig)
     return audit
-
-
-def standalone(folder, stem, letter, size, draw, dpi=600):
-    """Render one panel on its own canvas with the same draw function."""
-    sub = Path(folder) / "subfigures"
-    sub.mkdir(parents=True, exist_ok=True)
-    scale = 0.78 if size[0] >= 14 else 0.90
-    fig = plt.figure(figsize=np.asarray(size) * scale)
-    gs = fig.add_gridspec(1, 1, left=0.03, right=0.97, bottom=0.05, top=0.95)
-    draw_panel(fig, gs[0], letter, draw)
-    save(fig, sub, f"{stem}_{letter}", letters=False, dpi=dpi)
-
-
-def write_sub_readme(folder, stem, letters, script):
-    lines = ["# Subfigures", "",
-             "Each panel is rendered independently on its own canvas by the same drawing function used "
-             "for the combined figure (not cropped).", ""]
-    lines += [f"- {l}: `{stem}_{l}.png`, `{stem}_{l}.pdf`" for l in letters]
-    lines += ["", f"Drawing code: `scripts/{script}`; shared layout, maps and export: `scripts/figkit.py`."]
-    (Path(folder) / "subfigures" / "README.md").write_text("\n".join(lines) + "\n", encoding="utf-8")
 
 
 # ------------------------------------------------------------------ maps
